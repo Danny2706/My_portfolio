@@ -266,7 +266,7 @@ const portfolioItems = [
   return (
     <div className="flex min-h-screen bg-[#0D0D0D] text-white">
       {/* Sidebar */}
-      <aside className="fixed left-0 top-0 h-screen w-68 bg-[#1A1A1A] border-r border-[#2A2A2A] flex flex-col py-8 z-50">
+      <aside className="fixed left-0 top-0 h-screen w-64 bg-[#1A1A1A] border-r border-[#2A2A2A] flex flex-col py-8 z-50">
         {/* Profile */}
         <div className="flex flex-col items-center mb-10">
           <div className="size-30 rounded-full overflow-hidden border-2 border-[#FF0066] p-1">
@@ -335,7 +335,7 @@ kumilachew-22275b2a8/"
       </aside>
 
       {/* Main Content */}
-      <main className="ml-48 flex-1">
+      <main className="ml-64 flex-1">
         {/* Hero Section */}
         <section
           id="home"

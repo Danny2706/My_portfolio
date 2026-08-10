@@ -1,8 +1,4 @@
 
-  # Software Engineer Portfolio
-
-  This is a code bundle for Software Engineer Portfolio. The original project is available at https://www.figma.com/design/EXP7QYVu2oMXuLL54zaPfy/Software-Engineer-Portfolio.
-
   ## Running the code
 
   Run `npm i` to install the dependencies.

@@ -6,7 +6,7 @@ import greenPillImg from "../../assets/greenPillImg.jpg";
 import leadTrackingImg from "../../assets/leadTrackingImg.png";
 import aiChatImg from "../../assets/aiChatImg.jpg";
 import realEstateErpImg from "../../assets/realEstateErpImg.jpg";
-import golangShopImg from "../../assets/golangShopImg.jpg";
+import golangShopImg from "../../assets/lottery.png";
 import {
   Home,
   Briefcase,
@@ -66,12 +66,54 @@ export function ModernPortfolio() {
   ];
 
   const portfolioItems = [
-    { title: "HabeshaGo Unified Transport Service", subtitle: "Transport & Logistics Management Platform", image: habeshaGoImg, likes: "1.2k", url: "https://habesha-go-v2.vercel.app/", technologies: ["React", "Node.js", "PostgreSQL"] },
-    { title: "GreenPill LMS", subtitle: "Learning Management System", image: greenPillImg, likes: "980", url: "https://lms-mini-app-ir5c-git-main-daniel-kumilachews-projects.vercel.app/", technologies: ["React", "Prisma", "PostgreSQL"] },
-    { title: "Real Estate Lead Tracking System", subtitle: "CRM Dashboard + Odoo Integration", image: leadTrackingImg, likes: "1.4k", url: "https://real-estate-leadtracking-landingpage-1.onrender.com", technologies: ["React", "Odoo", "REST API"] },
-    { title: "AI Integrated ChatApp", subtitle: "AI-Powered Communication Platform", image: aiChatImg, likes: "1.1k", url: "https://ai-integrated-chat-app-6.onrender.com", technologies: ["React", "OpenAI", "Socket.IO"] },
-    { title: "Real Estate Properties AD ERP", subtitle: "Property & ERP Management Solution", image: realEstateErpImg, likes: "1.6k", url: "https://drive.google.com/file/d/1rjPWZajirdUXSh2OfSmsAjAsBdercqvf/view?usp=sharing", technologies: ["Odoo", "ERP", "PostgreSQL"] },
-    { title: "GoLang E-Commerce Platform", subtitle: "React + Go + Neon PostgreSQL", image: golangShopImg, likes: "850", url: "https://your-demo-link.com/ecommerce", technologies: ["Go", "React", "Neon"] },
+    {
+      title: "HabeshaGo Unified Transport Service",
+      subtitle: "Transport & Logistics Management Platform",
+      image: habeshaGoImg,
+      likes: "1.2k",
+      url: "https://habesha-go-v2.vercel.app/",
+      technologies: ["React", "Node.js", "PostgreSQL"],
+    },
+    {
+      title: "GreenPill LMS",
+      subtitle: "Learning Management System",
+      image: greenPillImg,
+      likes: "980",
+      url: "https://lms-mini-app-ir5c-git-main-daniel-kumilachews-projects.vercel.app/",
+      technologies: ["React", "Prisma", "PostgreSQL"],
+    },
+    {
+      title: "Real Estate Lead Tracking System",
+      subtitle: "CRM Dashboard + Odoo Integration",
+      image: leadTrackingImg,
+      likes: "1.4k",
+      url: "https://real-estate-leadtracking-landingpage-1.onrender.com",
+      technologies: ["React", "Odoo", "REST API"],
+    },
+    {
+      title: "AI Integrated ChatApp",
+      subtitle: "AI-Powered Communication Platform",
+      image: aiChatImg,
+      likes: "1.1k",
+      url: "https://ai-integrated-chat-app-6.onrender.com",
+      technologies: ["React", "OpenAI", "Socket.IO"],
+    },
+    {
+      title: "Real Estate Properties AD ERP",
+      subtitle: "Property & ERP Management Solution",
+      image: realEstateErpImg,
+      likes: "1.6k",
+      url: "https://drive.google.com/file/d/1rjPWZajirdUXSh2OfSmsAjAsBdercqvf/view?usp=sharing",
+      technologies: ["Odoo", "ERP", "PostgreSQL"],
+    },
+    {
+      title: "YGS Weekly Digital Lottery",
+      subtitle: "React + nodeJs + MongooDB",
+      image: golangShopImg,
+      likes: "850",
+      url: "https://ygs-weekly-lottery.vercel.app/",
+      technologies: ["Node.js", "React", "MongooDB"],
+    },
   ];
 
   const education = [

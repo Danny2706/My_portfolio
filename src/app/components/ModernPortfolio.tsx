@@ -7,6 +7,7 @@ import leadTrackingImg from "../../assets/leadTrackingImg.png";
 import aiChatImg from "../../assets/aiChatImg.jpg";
 import realEstateErpImg from "../../assets/realEstateErpImg.jpg";
 import golangShopImg from "../../assets/lottery.png";
+import Ecommerce from "../../assets/e-commerce.jpg"
 import {
   Home,
   Briefcase,
@@ -113,6 +114,14 @@ export function ModernPortfolio() {
       likes: "1.4k",
       url: "https://ygs-weekly-lottery.vercel.app/",
       technologies: ["Node.js", "React", "MongooDB"],
+    },
+    {
+      title: "HabeshaMart-GO_E-Commerce",
+      subtitle: "React + Go,Gin + Postgres,Redis",
+      image: Ecommerce,
+      likes: "1.4k",
+      url: "https://go-ecommerce-tsrh.vercel.app/",
+      technologies: ["Go,Gin", "React", "Postgresql,redis"],
     },
   ];
 
